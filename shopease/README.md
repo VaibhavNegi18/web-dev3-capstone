@@ -2,7 +2,7 @@
 
 > A role-based online store where customers browse and order products and admins manage the catalogue, orders and users.
 
-**Web Development 3 – Capstone Project** · Team: `<add names>` · Repo: `<add GitHub link>`
+**Web Development 3 – Capstone Project** 
 
 ---
 
